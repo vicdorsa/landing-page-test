@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChocoArt - Chocolates Artesanais</title>
+    <meta name="description" content="Chocolates artesanais feitos com paixão. Sabores únicos e design exclusivo.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">ChocoArt.</a>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sabores">Sabores</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato" class="btn-primary">Encomendar</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Edição Limitada</span>
+                <h1>A Doçura da Arte em Cada Pedaço</h1>
+                <p>Chocolates artesanais feitos à mão com ingredientes premium e um toque de criatividade. Uma explosão
+                    de sabores e cores.</p>
+                <div class="hero-btns">
+                    <a href="#sabores" class="btn-primary">Ver Coleção</a>
+                    <a href="#sobre" class="btn-secondary">Nossa História</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <!-- Image will be placed here -->
+                    <img src="hero_chocolate.png" alt="Torre de chocolates artesanais" id="hero-img">
+                </div>
+                <div class="floating-card c1">
+                    <span>🍫</span>
+                    <p>100% Cacau</p>
+                </div>
+                <div class="floating-card c2">
+                    <span>✨</span>
+                    <p>Artesanal</p>
+                </div>
+            </div>
+        </div>
+        <!-- Decorative Elements -->
+        <div class="polka-dot dot-1"></div>
+        <div class="polka-dot dot-2"></div>
+        <div class="polka-dot dot-3"></div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="sabores" class="products section-padding">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Nossos Sabores</h2>
+                <div class="divider"></div>
+                <p>Descubra a combinação perfeita entre o clássico e o inusitado.</p>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="card-header color-1">
+                        <h3>Ao Leite Clássico</h3>
+                    </div>
+                    <div class="card-body">
+                        <p>A cremosidade tradicional com um toque de baunilha de Madagascar.</p>
+                        <span class="price">R$ 25,90</span>
+                        <button class="btn-outline">Adicionar</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="card-header color-2">
+                        <h3>Meio Amargo 70%</h3>
+                    </div>
+                    <div class="card-body">
+                        <p>Intenso e sofisticado, para os verdadeiros amantes do cacau.</p>
+                        <span class="price">R$ 28,90</span>
+                        <button class="btn-outline">Adicionar</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="card-header color-3">
+                        <h3>Branco com Frutas</h3>
+                    </div>
+                    <div class="card-body">
+                        <p>Chocolate branco aveludado com pedaços de frutas vermelhas secas.</p>
+                        <span class="price">R$ 30,90</span>
+                        <button class="btn-outline">Adicionar</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="card-header color-4">
+                        <h3>Caramelo Salgado</h3>
+                    </div>
+                    <div class="card-body">
+                        <p>O equilíbrio perfeito entre o doce do caramelo e a flor de sal.</p>
+                        <span class="price">R$ 32,90</span>
+                        <button class="btn-outline">Adicionar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about section-padding">
+        <div class="container about-container">
+            <div class="about-text">
+                <h2>Feito com Amor e <span class="highlight">Criatividade</span></h2>
+                <p>Nossa missão é transformar o simples ato de comer chocolate em uma experiência memorável. Cada barra
+                    é embalada individualmente com designs exclusivos que refletem a alegria de viver.</p>
+                <ul class="features-list">
+                    <li>✔️ Ingredientes Orgânicos</li>
+                    <li>✔️ Embalagens Sustentáveis</li>
+                    <li>✔️ Sem Conservantes Artificiais</li>
+                </ul>
+            </div>
+            <div class="about-visual">
+                <div class="circle-bg"></div>
+                <div class="quote-box">
+                    "O chocolate é a resposta, não importa qual seja a pergunta."
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contato">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <h3>ChocoArt.</h3>
+                <p>Levando doçura para o seu dia a dia.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <a href="#home">Início</a>
+                <a href="#sabores">Sabores</a>
+                <a href="#sobre">Sobre</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <p>ola@chocoart.com.br</p>
+                <p>+55 11 99999-9999</p>
+                <div class="socials">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom center">
+            <p>&copy; 2024 ChocoArt. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
